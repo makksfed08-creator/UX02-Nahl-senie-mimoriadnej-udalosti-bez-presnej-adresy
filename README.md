@@ -1,10 +1,12 @@
 Nahlásenie mimoriadnej udalosti bez presnej adresy
 
+🇸🇰 Slovenská verzia
+
 O projekte
 
-Táto aplikácia slúži na nahlásenie mimoriadnej udalosti aj v prípade, keď používateľ nepozná svoju presnú adresu.
+Webová aplikácia umožňuje používateľovi nahlásiť mimoriadnu udalosť aj v prípade, keď nepozná svoju presnú adresu.
 
-Cieľom projektu je umožniť používateľovi jednoducho a rýchlo odoslať informácie o udalosti a jej približnej polohe.
+Cieľom projektu je zjednodušiť zadanie informácií o udalosti a jej približnej polohe.
 
 Hlavné funkcie
 
@@ -20,11 +22,11 @@ Iná mimoriadna udalosť
 
 Zadanie opisu udalosti.
 
-Podpora GPS polohy.
+Použitie GPS polohy.
 
 Manuálne zadanie približnej polohy, ak GPS nie je dostupné.
 
-Potvrdenie úspešného odoslania oznámenia.
+Potvrdenie odoslania oznámenia.
 
 Responzívny dizajn pre počítače a mobilné zariadenia.
 
@@ -38,7 +40,7 @@ PP02 – GPS nedostupné
 
 Používateľ nemá dostupnú GPS polohu. Manuálne zadá približné miesto alebo orientačné body, vyberie kategóriu udalosti, doplní opis a odošle oznámenie.
 
-Technológie
+Použité technológie
 
 React
 
@@ -48,24 +50,42 @@ Vite
 
 CSS
 
-Spustenie projektu
+Požiadavky na spustenie
 
-Nainštalujte Node.js.
+Pred spustením projektu je potrebné nainštalovať:
 
-Naklonujte repozitár:
+Node.js (odporúčaná verzia LTS)
+
+npm (je súčasťou inštalácie Node.js)
+
+Inštalácia a spustenie
+
+1. Získanie projektu
+
+Projekt je možné stiahnuť pomocou Git:
 
 git clone https://github.com/makksfed08-creator/UX02-Nahl-senie-mimoriadnej-udalosti-bez-presnej-adresy.git
 
-Otvorte priečinok projektu:
+Alebo na GitHube vybrať Code → Download ZIP a rozbaliť archív.
+
+2. Otvorenie priečinka projektu
+
+V termináli prejdite do priečinka projektu:
 
 cd UX02-Nahl-senie-mimoriadnej-udalosti-bez-presnej-adresy
 
-Nainštalujte závislosti:
+3. Inštalácia závislostí
 
 npm install
 
-Spustite aplikáciu:
+4. Spustenie aplikácie
 
 npm run dev
 
-Otvorte adresu zobrazenú v termináli, zvyčajne http://localhost:5173/.
+5. Otvorenie aplikácie
+
+V termináli sa zobrazí lokálna adresa, zvyčajne:
+
+http://localhost:5173/
+
+Otvorte túto adresu vo webovom prehliadači.
