@@ -1,7 +1,5 @@
 Nahlásenie mimoriadnej udalosti bez presnej adresy
 
-🇸🇰 Slovenská verzia
-
 O projekte
 
 Webová aplikácia umožňuje používateľovi nahlásiť mimoriadnu udalosť aj v prípade, keď nepozná svoju presnú adresu.
@@ -54,7 +52,7 @@ Požiadavky na spustenie
 
 Pred spustením projektu je potrebné nainštalovať:
 
-Node.js (odporúčaná verzia LTS)
+Node.js
 
 npm (je súčasťou inštalácie Node.js)
 
